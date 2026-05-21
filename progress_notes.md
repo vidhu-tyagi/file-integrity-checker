@@ -194,6 +194,27 @@ The project can currently:
 - Generate a report file
 
 ---
+---
+
+## Day 4 - Published Project on GitHub
+
+### What I Did
+
+- Created a GitHub repository named `file-integrity-checker`
+- Connected my local VS Code project to GitHub using Git
+- Made my first Git commit
+- Pushed the project files to GitHub
+- Published the project publicly as part of my cybersecurity learning journey
+
+### Commands Used
+
+```bash
+git init
+git add .
+git commit -m "Initial commit for file integrity checker"
+git branch -M main
+git remote add origin https://github.com/vidhu-tyagi/file-integrity-checker.git
+git push -u origin main
 
 ## Notes to Self
 
